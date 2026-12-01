@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-11-27T18:44:59.765Z",
+ "publishedAt": "2026-12-01T22:25:21.073Z",
  "activities": [
   {
    "id": "qhdxwa4w",
@@ -258,7 +258,7 @@
    "id": "99898drn",
    "name": "Palmilla Social Brunch",
    "category": "Experience",
-   "description": "Embark on a journey of flavors through Palmilla Social Club’s restaurants at Social Brunch. From Lucille’s Kitchen specialties to desserts from Lucille’s Café and cocktails at Sala 56, enjoy live music, family activities, interactive culinary stations, artisan products from Market del Tezal, and exclusive cocktails by Handshake, part of The World’s 50 Best Bars.\n\nPrice: $88 USD per person - Children (4-12): $44 USD - Children under 4 complimentary",
+   "description": "Embark on a journey of flavors through Palmilla Social Club’s restaurants at Social Brunch. From Lucille’s Kitchen specialties to desserts from Lucille’s Café and cocktails at Sala 56, enjoy live music, family activities, interactive culinary stations, artisan products from Market del Tezal, and exclusive cocktails by Handshake, part of The World’s 50 Best Bars.\n\nPrice: $88 USD per person - Children (4-12): $44 USD - Children under 4 complimentary\n*If your reservation includes Breakfast - Supplement: 30 USD per adult & 15 USD per child",
    "days": [
     6
    ],
@@ -276,9 +276,10 @@
    "source": "manual",
    "descriptionEs": "",
    "dates": [],
-   "start": "12:00",
-   "end": "16:00",
-   "migr": 2
+   "start": "10:00",
+   "end": "15:00",
+   "migr": 2,
+   "blackouts": []
   },
   {
    "id": "ew3sbkch",
@@ -344,66 +345,6 @@
    ]
   },
   {
-   "id": "fsh7vkf0",
-   "name": "Corazón Playero",
-   "category": "Experience",
-   "description": "Labeled as \"Wearable Art\", Isabel Andrade's Corazón Playero has become synonymous with high quality, hand crafted hats and accessories. Handwoven and produced in Los Cabos, each hat is a unique storytelling piece that can be customized for the perfect gift or keepsake.\n\nJoin us for an exclusive pop up with the local hatmakers to learn the art of the trade, peruse the latest collection or create your own unique design.",
-   "days": [
-    4,
-    5
-   ],
-   "dates": [
-    "2026-11-14",
-    "2026-11-21",
-    "2026-11-27",
-    "2026-11-28"
-   ],
-   "start": "09:00",
-   "end": "14:00",
-   "price": "",
-   "location": "Agua Pool",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "Corazon Playero Noviembre.pdf",
-   "addedAt": "2026-11-20T05:31:31.669Z",
-   "migr": 2
-  },
-  {
-   "id": "ter7cejl",
-   "name": "The Cabana Swim Show",
-   "category": "Experience",
-   "description": "Discover Cabana Swim Show, an exclusive pop-up experience featuring a curated swimwear collection\ninspired by a life by the sea. Showcasing pieces selected for their timeless design, exceptional quality, and effortless sophistication, the collection is designed to elevate every moment under the Los Cabos sun.",
-   "days": [
-    4
-   ],
-   "dates": [
-    "2026-11-27"
-   ],
-   "start": "11:00",
-   "end": "16:00",
-   "price": "",
-   "location": "Neo Boutique",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "Cabana Swimm Show.pdf",
-   "addedAt": "2026-11-20T05:34:12.565Z",
-   "migr": 2
-  },
-  {
    "id": "glztc9gd",
    "name": "Cooking Class",
    "category": "Dining",
@@ -463,114 +404,6 @@
    "active": true,
    "source": "manual",
    "dates": [],
-   "migr": 2
-  },
-  {
-   "id": "2f2xq4zy",
-   "name": "Complimentary Fitness Class - Yin Yoga",
-   "category": "Experience",
-   "description": "Slow down and let go. Yin Yoga uses long, quiet holds to release deep tension and restore a sense of calm, an unhurried practice set in the tranquillity of the One&Only Spa.",
-   "days": [
-    4
-   ],
-   "start": "07:00",
-   "end": "08:00",
-   "location": "One&Only Spa",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-11-27"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "m6k2mpee",
-   "name": "Complimentary Fitness Class - Power Yoga",
-   "category": "Experience",
-   "description": "Find your strength in motion. This dynamic, athletic practice builds heat, endurance and focus, so you leave energized and grounded, ready for the day ahead.",
-   "days": [
-    5
-   ],
-   "start": "07:00",
-   "end": "08:00",
-   "location": "One&Only Spa",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-11-28"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "s6fhtf4n",
-   "name": "Thanksgiving Sandcastle Contest",
-   "category": "Experience",
-   "description": "Our annual Thanksgiving Sandcastle Contest returns to Turtle Beach on Friday, November 27 at 10:00 AM, a family morning of sun, sand and imagination. Only 10 spots are available, so reserve with your Host.",
-   "days": [
-    4
-   ],
-   "start": "10:00",
-   "end": "11:00",
-   "location": "Turtle Beach",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-11-27"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "75qsc8xx",
-   "name": "Bubble & Pearls",
-   "category": "Experience",
-   "description": "Indulge in fresh oysters and champagne, savor gourmet burgers, sip handcrafted cocktails, and unwind with breathtaking views of the Sea of Cortez at our adults-only Vista Pool.",
-   "days": [
-    4
-   ],
-   "start": "12:00",
-   "end": "16:00",
-   "location": "Breeze",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-11-27"
-   ],
-   "blackouts": [],
    "migr": 2
   }
  ]
