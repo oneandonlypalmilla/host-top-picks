@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-12-11T00:52:19.269Z",
+ "publishedAt": "2026-12-18T16:56:13.569Z",
  "activities": [
   {
    "id": "nd05z2oq",
@@ -30,33 +30,6 @@
    "descriptionEs": "",
    "start": "17:30",
    "end": "22:00"
-  },
-  {
-   "id": "ltkd87ln",
-   "name": "Peninsula Nights",
-   "category": "Dining",
-   "description": "The rhythm of the night meets the flavors of Baja at Lucille’s Kitchen. Live music pairs perfectly with savory starters, premium cuts and the freshest Sea of Cortez flavors grilled to perfection and served family-style by Chef Carlos Grande, just as Lucille Bremmer did 70 years ago.\n\nPrice: $130 USD per person",
-   "days": [
-    4
-   ],
-   "dates": [],
-   "price": "",
-   "location": "Lucille's Kitchen",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 0,
-    "family": 1,
-    "celebration": 0,
-    "relax": 0
-   },
-   "active": true,
-   "source": "INTERACTIVE GUEST WEEKLY #45 ENG 2026-comprimido.pdf",
-   "addedAt": "2026-11-06T22:25:28.964Z",
-   "migr": 2,
-   "descriptionEs": "",
-   "start": "17:30",
-   "end": "21:30"
   },
   {
    "id": "zoeumjyn",
@@ -396,7 +369,8 @@
    "dates": [
     "2026-12-21"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "qaajeqhb",
@@ -422,7 +396,8 @@
    "dates": [
     "2026-12-22"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "j42a6wyg",
@@ -448,7 +423,8 @@
    "dates": [
     "2026-12-23"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "qxh9wid9",
@@ -474,7 +450,8 @@
    "dates": [
     "2026-12-24"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "k36j968j",
@@ -500,7 +477,8 @@
    "dates": [
     "2026-12-25"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "qs9n5s0z",
@@ -526,7 +504,8 @@
    "dates": [
     "2026-12-26"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "w23bzw2h",
@@ -552,7 +531,8 @@
    "dates": [
     "2026-12-27"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "tyyzwfbc",
@@ -580,7 +560,8 @@
     "2026-12-28",
     "2026-12-29"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "l7b7fb3t",
@@ -606,7 +587,8 @@
    "dates": [
     "2026-12-31"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "ft2ta234",
@@ -632,7 +614,8 @@
    "dates": [
     "2027-01-01"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "hqg6hzmb",
@@ -658,7 +641,43 @@
    "dates": [
     "2027-01-02"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
+  },
+  {
+   "id": "rc5aqdv4",
+   "name": "Masters in Resindency: Deckman's en el Mogor",
+   "category": "Experience",
+   "description": "Embark on a culinary journey through Baja California with Michelin-starred Chef Drew\nDeckman, taking over dinner-service at Lucille’s Kitchen with a menu celebrating the richness of\nthe Baja Peninsula and the artistry of cooking over fire.",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start": "18:00",
+   "end": "22:00",
+   "location": "Lucille's Kitchen",
+   "dateFrom": "2026-12-15",
+   "dateTo": "2027-03-31",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [],
+   "blackouts": [
+    {
+     "from": "2026-12-31",
+     "to": "2026-12-31"
+    }
+   ]
   }
  ]
 }
