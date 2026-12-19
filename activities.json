@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-12-19T07:46:53.325Z",
+ "publishedAt": "2026-12-19T15:12:47.144Z",
  "activities": [
   {
    "id": "nd05z2oq",
@@ -293,38 +293,6 @@
      "to": "2026-11-26"
     }
    ]
-  },
-  {
-   "id": "glztc9gd",
-   "name": "Cooking Class",
-   "category": "Dining",
-   "description": "Discover the vibrant flavors and traditional techniques of regional Mexican cuisine in a hands-on cooking class led by our expert chefs.\n\nLucille’s Kitchen\n$3,460 MXN per person",
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "dates": [],
-   "start": "13:00",
-   "end": "15:00",
-   "price": "MXN 3460 per person",
-   "location": "Lucille's Kitchen",
-   "dateFrom": "2026-12-14",
-   "dateTo": "2027-01-03",
-   "fit": {
-    "romantic": 1,
-    "family": 0,
-    "celebration": 0,
-    "relax": 0
-   },
-   "active": true,
-   "source": "OOPA Festive Brochure_2026.pdf",
-   "addedAt": "2026-11-20T05:36:16.325Z",
-   "migr": 2
   },
   {
    "id": "aqpf16c6",
@@ -719,7 +687,9 @@
    "active": true,
    "source": "manual",
    "dates": [],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2,
+   "_dates": []
   },
   {
    "id": "okmxucr8",
@@ -749,7 +719,8 @@
    "active": true,
    "source": "manual",
    "dates": [],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "mjufuzub",
@@ -779,7 +750,8 @@
    "active": true,
    "source": "manual",
    "dates": [],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "gv95d7g8",
@@ -809,7 +781,8 @@
    "active": true,
    "source": "manual",
    "dates": [],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "0xm98vko",
@@ -839,7 +812,8 @@
    "active": true,
    "source": "manual",
    "dates": [],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "oss9vynw",
@@ -866,7 +840,8 @@
     "2026-12-22",
     "2026-12-29"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "4t0dxcm5",
@@ -893,7 +868,8 @@
     "2026-12-23",
     "2026-12-30"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "sxo9v1f3",
@@ -921,7 +897,8 @@
    "active": true,
    "source": "manual",
    "dates": [],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "wi7ph6p2",
@@ -947,7 +924,8 @@
    "dates": [
     "2026-12-24"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "6osxh0zi",
@@ -973,7 +951,8 @@
    "dates": [
     "2026-12-24"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "20rwlk31",
@@ -999,7 +978,8 @@
    "dates": [
     "2026-12-24"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "an12075r",
@@ -1025,7 +1005,8 @@
    "dates": [
     "2026-12-25"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "usxh6a4i",
@@ -1051,7 +1032,8 @@
    "dates": [
     "2026-12-25"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "q0qy2of1",
@@ -1077,7 +1059,8 @@
    "dates": [
     "2026-12-25"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "ymckk0jb",
@@ -1103,7 +1086,8 @@
    "dates": [
     "2026-12-25"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "bbeezvxb",
@@ -1129,7 +1113,8 @@
    "dates": [
     "2026-12-25"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "tpsiqi24",
@@ -1159,7 +1144,8 @@
     "2026-12-26",
     "2026-12-30"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "p8uudzfb",
@@ -1186,7 +1172,8 @@
     "2026-12-26",
     "2027-01-02"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "tvlr39fp",
@@ -1214,7 +1201,8 @@
     "2026-12-27",
     "2026-12-28"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "qtguufb9",
@@ -1242,7 +1230,8 @@
     "2026-12-28",
     "2026-12-29"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "3skxegp6",
@@ -1268,7 +1257,8 @@
    "dates": [
     "2027-01-01"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "cv681ngf",
@@ -1294,7 +1284,8 @@
    "dates": [
     "2026-12-31"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "wumwla1o",
@@ -1320,7 +1311,8 @@
    "dates": [
     "2026-12-31"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   },
   {
    "id": "m9aw91ds",
@@ -1346,7 +1338,8 @@
    "dates": [
     "2026-12-31"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   }
  ]
 }
