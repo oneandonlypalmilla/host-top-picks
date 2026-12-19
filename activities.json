@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-12-18T16:56:13.569Z",
+ "publishedAt": "2026-12-19T07:46:53.325Z",
  "activities": [
   {
    "id": "nd05z2oq",
@@ -94,7 +94,8 @@
    "migr": 2,
    "descriptionEs": "",
    "start": "09:00",
-   "end": "19:00"
+   "end": "19:00",
+   "_dates": []
   },
   {
    "id": "v5unqoyb",
@@ -244,7 +245,17 @@
    "dates": [],
    "start": "17:30",
    "end": "21:00",
-   "migr": 2
+   "migr": 2,
+   "blackouts": [
+    {
+     "from": "2026-12-23",
+     "to": "2026-12-23"
+    },
+    {
+     "from": "2026-12-30",
+     "to": "2026-12-30"
+    }
+   ]
   },
   {
    "id": "v8lcxm90",
@@ -677,7 +688,665 @@
      "from": "2026-12-31",
      "to": "2026-12-31"
     }
-   ]
+   ],
+   "migr": 2
+  },
+  {
+   "id": "98m7gfr9",
+   "name": "Cooking Class",
+   "category": "Experience",
+   "description": "Discover the vibrant flavors and traditional techniques of regional Mexican cuisine in a hands-on cooking class led by our expert chefs.\n\nDuration: 1 hour\n$3,460 MXN per person (equivalent to US$173)",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start": "13:00",
+   "end": "16:00",
+   "location": "Lucille's Kitchen",
+   "dateFrom": "2026-12-14",
+   "dateTo": "2027-01-03",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [],
+   "blackouts": []
+  },
+  {
+   "id": "okmxucr8",
+   "name": "S’mores Around the Fire Pit",
+   "category": "Experience",
+   "description": "Savor golden hour with curated wine tastings, artisanal bites, and sweet traditions around the Vista Fire Pit beneath the Baja sky.\n\nPrice varies.",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start": "17:00",
+   "end": "18:00",
+   "location": "Vista Fire Pit",
+   "dateFrom": "2026-12-14",
+   "dateTo": "2027-01-03",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [],
+   "blackouts": []
+  },
+  {
+   "id": "mjufuzub",
+   "name": "Chocolate & Coffee Class",
+   "category": "Experience",
+   "description": "An intimate sensory experience inspired by Mexico’s cultural richness, transforming coffee and cacao into an expression of craft, history, and hospitality.\n\nPrice: $1,297 MXN per person (equivalent to 65 USD)",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start": "11:00",
+   "end": "12:00",
+   "location": "Vista Point",
+   "dateFrom": "2026-12-14",
+   "dateTo": "2027-01-03",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [],
+   "blackouts": []
+  },
+  {
+   "id": "gv95d7g8",
+   "name": "Sake Class",
+   "category": "Experience",
+   "description": "Discover the art of sake with a curated tasting of some of our favorites from Hoshi’s extensive collection from across Japan and Mexico.\n\nDuration: 1hr\nPrice: $3,287 MXN per person (equivalent to 165 USD)",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "location": "Hoshi Restaurant",
+   "dateFrom": "2026-12-14",
+   "dateTo": "2027-01-03",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [],
+   "blackouts": []
+  },
+  {
+   "id": "0xm98vko",
+   "name": "Holiday Hacienda",
+   "category": "Experience",
+   "description": "Savor the spirit of the season as carols, nightly entertainment and festive cocktails set the tone for the evening ahead.",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start": "18:00",
+   "end": "22:00",
+   "location": "Hacienda Fountain",
+   "dateFrom": "2026-12-21",
+   "dateTo": "2027-01-03",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [],
+   "blackouts": []
+  },
+  {
+   "id": "oss9vynw",
+   "name": "Smudge Bundle & Herbal Compress Workshop",
+   "category": "Experience",
+   "description": "Connect with nature through a hands-on workshop exploring aromatic herbs, flowers and botanicals. Create your own artisanal smudge bundle or herbal compress while discovering traditional practices that encourage relaxation, mindfulness and wellbeing.\n\nDuration: 60 minutes\nPrice: $75 USD per person - Limited to 15 participants",
+   "days": [
+    1
+   ],
+   "start": "10:00",
+   "end": "11:00",
+   "location": "One&Only Spa",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-22",
+    "2026-12-29"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "4t0dxcm5",
+   "name": "México Mágico",
+   "category": "Experience",
+   "description": "Immerse yourself in the vibrant spirit of Mexico with an evening of live entertainment, artisanal pop-ups, and handcrafted treasures. Savor the flavors of traditional Mexican cuisine through thoughtfully curated food stations, complemented by regional spirits and festive libations.\n\nPrice: Adults: $2,218 MXN per person (equivalent to 110 USD) - Kids: $1,400 MXN per person (equivalent to 70 USD)",
+   "days": [
+    2
+   ],
+   "start": "17:30",
+   "end": "22:00",
+   "location": "Agua Restaurant",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-23",
+    "2026-12-30"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "sxo9v1f3",
+   "name": "Youth Tennis Camps",
+   "category": "Experience",
+   "description": "Young tennis enthusiasts are invited to develop their skills with expert instruction in a fun and engaging setting. Designed for different ages and abilities, each camp includes five hours of group lessons, equipment and a personalized progress report. Limited to 3 - 6 players per session.\n\nKids Tennis Camp\nAges 5 - 10\n4:00pm - 5:00pm\n$220 USD per week\n$50 USD per session\n\nTeens Tennis Camp\nAges 11 - 16 \n5:00pm - 6:00pm $270 USD per week\n$60 USD per session",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "start": "16:00",
+   "end": "18:00",
+   "location": "Tennis Courts at Palmilla Golf Club",
+   "dateFrom": "2026-12-21",
+   "dateTo": "2027-01-01",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [],
+   "blackouts": []
+  },
+  {
+   "id": "wi7ph6p2",
+   "name": "NIGHT OF NIKKEI",
+   "category": "Experience",
+   "description": "Explore the rich dialogue between Japan and Peru through vibrant Nikkei flavors, enjoyed à la carte or as a tasting journey.\n\nÀ la carte & tasting menu",
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "end": "22:00",
+   "location": "Hoshi Restaurant",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-24"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "6osxh0zi",
+   "name": "FIRE & EMBERS",
+   "category": "Experience",
+   "description": "Delight in steakhouse signatures and wood fire grill favorites alongside Chef Octavio’s seasonal holiday specials, thoughtfully crafted for the occasion.\n\nÀ la carte & holiday specials",
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "end": "22:00",
+   "location": "Seared",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-24"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "20rwlk31",
+   "name": "NOCHE BUENA AT AGUA RESTAURANT",
+   "category": "Experience",
+   "description": "Gather with family and friends over a festive family-style set menu inspired by seasonal flavors, Mexican traditions and the spirit of togetherness.\n\nAdults: $4,160 MXN (equivalent to 208 USD)\nTeens (12-16 years old): $2,770 MXN (equivalent to 139 USD)\nChildren: $1,380 MXN (equivalent to 69 USD)",
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "end": "22:00",
+   "location": "Agua Restaurant",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-24"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "an12075r",
+   "name": "Santa’s Arrival",
+   "category": "Experience",
+   "description": "Welcome Santa and his merry companions as they land their sleigh at the resort, bringing the spirit of the North Pole for an unforgettable celebration on the shores of One&Only Palmilla.",
+   "days": [
+    4
+   ],
+   "start": "10:00",
+   "end": "11:00",
+   "location": "",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-25"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "usxh6a4i",
+   "name": "Jolly Pool Party",
+   "category": "Experience",
+   "description": "Celebrate Christmas Day poolside with a festive Food Market featuring live culinary stations, local artisan vendors, seasonal flavors, and family-friendly entertainment.\n\nÀ la carte",
+   "days": [
+    4
+   ],
+   "start": "12:30",
+   "end": "15:30",
+   "location": "Agua Pool",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-25"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "q0qy2of1",
+   "name": "Christmas Day Brunch",
+   "category": "Experience",
+   "description": "Savor a festive Christmas brunch featuring seasonal culinary offerings, warm holiday traditions, and the vibrant atmosphere of the Palmilla Social Club.",
+   "days": [
+    4
+   ],
+   "start": "12:00",
+   "end": "16:00",
+   "location": "Lucille's Kitchen",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-25"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "ymckk0jb",
+   "name": "ST. NICK’S NIKKEI",
+   "category": "Experience",
+   "description": "Discover a festive Nikkei experience, blending Japanese craftsmanship and Peruvian vibrancy through tasting and à la carte menus. \n\nÀ la carte & tasting menu",
+   "days": [
+    4
+   ],
+   "start": "17:30",
+   "end": "22:00",
+   "location": "Hoshi Restaurant",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-25"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "bbeezvxb",
+   "name": "A FEAST OF FIRE & FLAVOR",
+   "category": "Experience",
+   "description": "Gather for an unforgettable Christmas dinner featuring our signature steakhouse à la carte menu and festive holiday specialties by Chef Octavio.\n\nÀ la carte & holiday specials",
+   "days": [
+    4
+   ],
+   "start": "17:30",
+   "end": "22:00",
+   "location": "Seared",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-25"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "tpsiqi24",
+   "name": "Oysters & Champagne",
+   "category": "Experience",
+   "description": "Enjoy an afternoon of live DJ entertainment, fresh oysters, and Champagne in a relaxed oceanfront setting. Unwind with handcrafted bites, sparkling pours, and vibrant beats at our adults-only Vista Pool.\n\nÀ la carte",
+   "days": [
+    2,
+    3,
+    5
+   ],
+   "start": "12:00",
+   "end": "16:00",
+   "location": "Vista Pool",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-30"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "p8uudzfb",
+   "name": "Pelican Beach Day Party",
+   "category": "Experience",
+   "description": "A day of sun, sea and toes in the sand paired with the perfect soundtrack for enjoying your beach-front holiday.\n\nÀ la carte",
+   "days": [
+    5
+   ],
+   "start": "12:00",
+   "end": "16:00",
+   "location": "Pelican Beach",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-26",
+    "2027-01-02"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "tvlr39fp",
+   "name": "Palmilla Pickleball Tournament",
+   "category": "Experience",
+   "description": "Our yearly tournament is back. Sign up with your partner and get ready to take a shot at the championship title. The competition begins with an elimination round followed by semi-finals and finals. Fans are invited to cheer on the players while enjoying light refreshments and taking in panoramic views of the Sea of Cortez.",
+   "days": [
+    0,
+    6
+   ],
+   "start": "10:00",
+   "end": "",
+   "location": "Palmilla Golf Club Pickleball Courts",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-27",
+    "2026-12-28"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "qtguufb9",
+   "name": "Hugo Aguilar Art Residency",
+   "category": "Experience",
+   "description": "Discover the world of Mexican contemporary art with an exclusive residency by artist Hugo Aguilar. Watch as he paints live and engages with guests, offering a unique opportunity to experience his creative process firsthand while celebrating art, culture and connection.",
+   "days": [
+    0,
+    1
+   ],
+   "start": "14:00",
+   "end": "20:00",
+   "location": "Hacienda Fountain",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "3skxegp6",
+   "name": "Day One Brunch",
+   "category": "Experience",
+   "description": "Start the new year with a leisurely brunch at Lucille’s Kitchen, located within the vibrant Palmilla Social Club. Savor Baja-inspired flavors, handcrafted specialties, and a warm, welcoming atmosphere designed for gathering with family and friends as you toast to the year ahead.\n\nPrice: Adults: $1,995 MXN (equivalent to 100 USD | Kids: $1,330 MXN (equivalent to 66 USD)",
+   "days": [
+    4
+   ],
+   "start": "12:00",
+   "end": "16:00",
+   "location": "Lucille's Kitchen",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2027-01-01"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "cv681ngf",
+   "name": "New Year’s Eve Soirée & Fireworks Show",
+   "category": "Experience",
+   "description": "Ring in 2027 with a celebration that blends rich tradition and modern elegance. Guests are invited to cast heartfelt wishes for the year ahead while bengala sparklers light the night alongside Los Cabos’ most spectacular firework display and live entertainment elevates the energy with a dynamic soundtrack to an unforgettable evening.",
+   "days": [
+    3
+   ],
+   "start": "23:00",
+   "end": "",
+   "location": "Agua Restaurant",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-31"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "wumwla1o",
+   "name": "KidsOnly NYE Pajama Party",
+   "category": "Experience",
+   "description": "Little ones are invited to celebrate in comfort (and their favorite pajamas) at our fun-packed NYE Party. Guests aged 11 and under can enjoy fun games, delicious food and piñata-smashing galore.\n\n8:00pm - 1:00am\nComplimentary",
+   "days": [
+    3
+   ],
+   "start": "20:00",
+   "end": "",
+   "location": "KidsOnly",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-31"
+   ],
+   "blackouts": []
+  },
+  {
+   "id": "m9aw91ds",
+   "name": "New Year’s Eve Dinner",
+   "category": "Experience",
+   "description": "Bid farewell to 2026 with your choice of  five-course tasting menu experience, including a journey through the regional flavors of Mexico at Agua, elevated steakhouse signatures from SEARED,  an Italian feast at Il Pergolato and a celebration of both Baja land and sea at Palmilla Social Club or a special Nikkei tasting menu from Hoshi. After dinner, enjoy complimentary access to the New Year’s Eve party and midnight champagne toast at Agua.\n\nAgua\nFive-course set menu | $320 USD per person*\n\nSEARED\nFive-course set menu | $370 USD per person*\n\nIl Pergolato\nFive-course set menu | $320 USD per person*\n\nHoshi\nSpecial tasting menu | $320 USD per person*\n\nLucille’s Kitchen\nFive-course set menu | $320 USD per person*\n\n*Prices are in USD and include taxes and service charge.",
+   "days": [
+    3
+   ],
+   "start": "17:30",
+   "end": "22:00",
+   "location": "",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-31"
+   ],
+   "blackouts": []
   }
  ]
 }
