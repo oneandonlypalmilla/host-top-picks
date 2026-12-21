@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-12-21T17:04:19.976Z",
+ "publishedAt": "2026-12-21T22:14:41.904Z",
  "activities": [
   {
    "id": "nd05z2oq",
@@ -792,7 +792,7 @@
    "id": "0xm98vko",
    "name": "Holiday Hacienda",
    "category": "Experience",
-   "description": "Savor the spirit of the season as carols, nightly entertainment and festive cocktails set the tone for the evening ahead.",
+   "description": "Savor the spirit of the season as carols, nightly entertainment and festive cocktails set the tone for the evening ahead.\n\nPrice: A la carte",
    "days": [
     0,
     1,
