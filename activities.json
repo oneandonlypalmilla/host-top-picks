@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-12-22T20:14:07.974Z",
+ "publishedAt": "2026-12-22T22:25:18.629Z",
  "activities": [
   {
    "id": "nd05z2oq",
@@ -1316,7 +1316,10 @@
     "2026-12-31"
    ],
    "blackouts": [],
-   "migr": 2
+   "migr": 2,
+   "_dates": [
+    "2026-12-31"
+   ]
   },
   {
    "id": "m9aw91ds",
@@ -1375,6 +1378,32 @@
    "dates": [],
    "blackouts": [],
    "migr": 2
+  },
+  {
+   "id": "4e9ez60j",
+   "name": "MOVIE UNDER THE STARS- KIDSONLY",
+   "category": "Experience",
+   "description": "Little ones are invited to enjoy Movie under the Stars - Toy Story 5 \nGuests aged 11 and under\nComplimentary",
+   "days": [
+    2
+   ],
+   "start": "18:00",
+   "end": "20:00",
+   "location": "Colibri Garden",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-23"
+   ],
+   "blackouts": []
   }
  ]
 }
