@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-12-22T22:25:18.629Z",
+ "publishedAt": "2026-12-22T23:03:03.907Z",
  "activities": [
   {
    "id": "nd05z2oq",
@@ -23,7 +23,7 @@
     "celebration": 1,
     "relax": 0
    },
-   "active": true,
+   "active": false,
    "source": "INTERACTIVE GUEST WEEKLY #45 ENG 2026-comprimido.pdf",
    "addedAt": "2026-11-06T22:25:28.964Z",
    "migr": 2,
@@ -1403,7 +1403,8 @@
    "dates": [
     "2026-12-23"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   }
  ]
 }
