@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-12-29T23:04:22.342Z",
+ "publishedAt": "2026-12-30T17:32:13.202Z",
  "activities": [
   {
    "id": "nd05z2oq",
@@ -329,195 +329,6 @@
    "migr": 2
   },
   {
-   "id": "xyrew6mj",
-   "name": "Camilla Pop-Up",
-   "category": "Experience",
-   "description": "Celebrate the season with CAMILLA, a collection of striking prints and artful silhouettes inspired \nby journeys around the world. Rich in color, detail, and craftsmanship, each piece brings a sense \nof wondervand festive glamour.",
-   "days": [
-    0
-   ],
-   "start": "09:00",
-   "end": "18:00",
-   "location": "Neo Boutique",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-21"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "qaajeqhb",
-   "name": "Agape Pop-Up",
-   "category": "Experience",
-   "description": "Inspired by Baja sunsets, Agape’s Ecos del Atardecer collection blends natural elements with \nelegant fashion, fine jewelry, and handcrafted accessories. Each piece celebrates local artistry, \ntimeless beauty, and the spirit of Baja.",
-   "days": [
-    1
-   ],
-   "start": "09:00",
-   "end": "18:00",
-   "location": "Neo Boutique",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-22"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "j42a6wyg",
-   "name": "Sease X One&Only",
-   "category": "Experience",
-   "description": "SEASE x One&Only blends Italian craftsmanship with the spirit of exploration. Designed for \nmodern travelers, the collection combines refined tailoring, natural fibers, and effortless \nversatility inspired by life between land and sea.",
-   "days": [
-    2
-   ],
-   "start": "09:00",
-   "end": "18:00",
-   "location": "Neo Boutique",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-23"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "qxh9wid9",
-   "name": "Cartier Pop-Up",
-   "category": "Experience",
-   "description": "Cartier Eyewear embodies timeless elegance and exceptional craftsmanship. Defined by design \nand iconic details, each piece reflects the Maison’s legacy, offering a sophisticated expression \nof style and enduring French savoir-faire.",
-   "days": [
-    3
-   ],
-   "start": "09:00",
-   "end": "21:00",
-   "location": "Neo Boutique",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-24"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "k36j968j",
-   "name": "Montroi Pop-Up",
-   "category": "Experience",
-   "description": "Montroi captures the essence of extraordinary destinations through handcrafted fragrances \ncreated in Grasse, France. Inspired by iconic One&Only resorts, each scent evokes the \nmemories, landscapes, and spirit of travel, transforming every moment into a lasting keepsake.",
-   "days": [
-    4
-   ],
-   "start": "09:00",
-   "end": "21:00",
-   "location": "Neo Boutique",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-25"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "qs9n5s0z",
-   "name": "Corazon Playero",
-   "category": "Experience",
-   "description": "Corazón Playero celebrates effortless resort style through thoughtfully crafted pieces inspired \nby sun-soaked days by the sea. Lightweight, versatile, and timeless, each design captures the \nrelaxed elegance of coastal living.",
-   "days": [
-    5
-   ],
-   "start": "09:00",
-   "end": "14:00",
-   "location": "Hacienda Fountain",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-26"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "w23bzw2h",
-   "name": "Sergio Tirado",
-   "category": "Experience",
-   "description": "Sergio Tirado blends contemporary Mexican design with artisanal craftsmanship. Defined by \nrefined silhouettes and distinctive details, each piece celebrates individuality, timeless \nelegance, and the rich creative heritage of Mexico.",
-   "days": [
-    6
-   ],
-   "start": "10:00",
-   "end": "16:00",
-   "location": "Neo Boutique",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-27"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
    "id": "l7b7fb3t",
    "name": "Zimmerman: The Last Look of the Year",
    "category": "Experience",
@@ -800,34 +611,6 @@
    "migr": 2
   },
   {
-   "id": "oss9vynw",
-   "name": "Smudge Bundle & Herbal Compress Workshop",
-   "category": "Experience",
-   "description": "Connect with nature through a hands-on workshop exploring aromatic herbs, flowers and botanicals. Create your own artisanal smudge bundle or herbal compress while discovering traditional practices that encourage relaxation, mindfulness and wellbeing.\n\nDuration: 60 minutes\nPrice: $75 USD per person - Limited to 15 participants",
-   "days": [
-    1
-   ],
-   "start": "10:00",
-   "end": "11:00",
-   "location": "One&Only Spa",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-22",
-    "2026-12-29"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
    "id": "4t0dxcm5",
    "name": "México Mágico",
    "category": "Experience",
@@ -881,222 +664,6 @@
    "active": true,
    "source": "manual",
    "dates": [],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "wi7ph6p2",
-   "name": "NIGHT OF NIKKEI",
-   "category": "Experience",
-   "description": "Explore the rich dialogue between Japan and Peru through vibrant Nikkei flavors, enjoyed à la carte or as a tasting journey.\n\nÀ la carte & tasting menu",
-   "days": [
-    3
-   ],
-   "start": "17:30",
-   "end": "22:00",
-   "location": "Hoshi Restaurant",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-24"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "6osxh0zi",
-   "name": "FIRE & EMBERS",
-   "category": "Experience",
-   "description": "Delight in steakhouse signatures and wood fire grill favorites alongside Chef Octavio’s seasonal holiday specials, thoughtfully crafted for the occasion.\n\nÀ la carte & holiday specials",
-   "days": [
-    3
-   ],
-   "start": "17:30",
-   "end": "22:00",
-   "location": "Seared",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-24"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "20rwlk31",
-   "name": "NOCHE BUENA AT AGUA RESTAURANT",
-   "category": "Experience",
-   "description": "Gather with family and friends over a festive family-style set menu inspired by seasonal flavors, Mexican traditions and the spirit of togetherness.\n\nAdults: $4,160 MXN (equivalent to 208 USD)\nTeens (12-16 years old): $2,770 MXN (equivalent to 139 USD)\nChildren: $1,380 MXN (equivalent to 69 USD)",
-   "days": [
-    3
-   ],
-   "start": "17:30",
-   "end": "22:00",
-   "location": "Agua Restaurant",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-24"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "an12075r",
-   "name": "Santa’s Arrival",
-   "category": "Experience",
-   "description": "Welcome Santa and his merry companions as they land their sleigh at the resort, bringing the spirit of the North Pole for an unforgettable celebration on the shores of One&Only Palmilla.",
-   "days": [
-    4
-   ],
-   "start": "10:00",
-   "end": "11:00",
-   "location": "",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-25"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "usxh6a4i",
-   "name": "Jolly Pool Party",
-   "category": "Experience",
-   "description": "Celebrate Christmas Day poolside with a festive Food Market featuring live culinary stations, local artisan vendors, seasonal flavors, and family-friendly entertainment.\n\nÀ la carte",
-   "days": [
-    4
-   ],
-   "start": "12:30",
-   "end": "15:30",
-   "location": "Agua Pool",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-25"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "q0qy2of1",
-   "name": "Christmas Day Brunch",
-   "category": "Experience",
-   "description": "Savor a festive Christmas brunch featuring seasonal culinary offerings, warm holiday traditions, and the vibrant atmosphere of the Palmilla Social Club.",
-   "days": [
-    4
-   ],
-   "start": "12:00",
-   "end": "16:00",
-   "location": "Lucille's Kitchen",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-25"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "ymckk0jb",
-   "name": "ST. NICK’S NIKKEI",
-   "category": "Experience",
-   "description": "Discover a festive Nikkei experience, blending Japanese craftsmanship and Peruvian vibrancy through tasting and à la carte menus. \n\nÀ la carte & tasting menu",
-   "days": [
-    4
-   ],
-   "start": "17:30",
-   "end": "22:00",
-   "location": "Hoshi Restaurant",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-25"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "bbeezvxb",
-   "name": "A FEAST OF FIRE & FLAVOR",
-   "category": "Experience",
-   "description": "Gather for an unforgettable Christmas dinner featuring our signature steakhouse à la carte menu and festive holiday specialties by Chef Octavio.\n\nÀ la carte & holiday specials",
-   "days": [
-    4
-   ],
-   "start": "17:30",
-   "end": "22:00",
-   "location": "Seared",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-25"
-   ],
    "blackouts": [],
    "migr": 2
   },
@@ -1155,35 +722,6 @@
    "dates": [
     "2026-12-26",
     "2027-01-02"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "tvlr39fp",
-   "name": "Palmilla Pickleball Tournament",
-   "category": "Experience",
-   "description": "Our yearly tournament is back. Sign up with your partner and get ready to take a shot at the championship title. The competition begins with an elimination round followed by semi-finals and finals. Fans are invited to cheer on the players while enjoying light refreshments and taking in panoramic views of the Sea of Cortez.",
-   "days": [
-    0,
-    6
-   ],
-   "start": "10:00",
-   "end": "",
-   "location": "Palmilla Golf Club Pickleball Courts",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-27",
-    "2026-12-28"
    ],
    "blackouts": [],
    "migr": 2
@@ -1275,11 +813,11 @@
    "id": "wumwla1o",
    "name": "KidsOnly NYE Pajama Party",
    "category": "Experience",
-   "description": "Little ones are invited to celebrate in comfort (and their favorite pajamas) at our fun-packed NYE Party. Guests aged 11 and under can enjoy fun games, delicious food and piñata-smashing galore.\n\n8:00pm - 1:00am\nComplimentary",
+   "description": "Little ones are invited to celebrate in comfort (and their favorite pajamas) at our fun-packed NYE Party. Guests aged 11 and under can enjoy fun games, delicious food and piñata-smashing galore.\n\n6:00pm - 1:00am\nComplimentary",
    "days": [
     3
    ],
-   "start": "20:00",
+   "start": "18:00",
    "end": "",
    "location": "KidsOnly",
    "dateFrom": "",
@@ -1296,10 +834,7 @@
     "2026-12-31"
    ],
    "blackouts": [],
-   "migr": 2,
-   "_dates": [
-    "2026-12-31"
-   ]
+   "migr": 2
   },
   {
    "id": "m9aw91ds",
@@ -1329,94 +864,6 @@
    "migr": 2
   },
   {
-   "id": "wdbhu9ac",
-   "name": "Meet Santa at Santa’s House",
-   "category": "Experience",
-   "description": "Join us for a magical Christmas experience at Santa’s House! Bring your loved ones, meet Santa Claus, and capture unforgettable holiday memories with a special festive photo. We look forward to celebrating the magic of Christmas with you!\n\nComplimentary",
-   "days": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "start": "18:00",
-   "end": "20:00",
-   "location": "Santa´s House",
-   "dateFrom": "2026-12-21",
-   "dateTo": "2026-12-23",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
-   "id": "4e9ez60j",
-   "name": "MOVIE UNDER THE STARS- KIDSONLY",
-   "category": "Experience",
-   "description": "Little ones are invited to enjoy Movie under the Stars - Toy Story 5 \nGuests aged 11 and under\nComplimentary",
-   "days": [
-    2
-   ],
-   "start": "18:00",
-   "end": "20:00",
-   "location": "Colibri Garden",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-23"
-   ],
-   "blackouts": [],
-   "migr": 2,
-   "_dates": [
-    "2026-12-23"
-   ]
-  },
-  {
-   "id": "ol4nynsf",
-   "name": "Movie Under the Stars - STEPS",
-   "category": "Experience",
-   "description": "As the sun sets over Palmilla, Colibri Garden becomes an open-air cinema for our youngest guests. Join KidsOnly for STEPS, with pizza, warm churros, chocolate-covered strawberries, and hot chocolate to sip under the night sky.\n\nGuests aged 11 and under - Complimentary",
-   "days": [
-    1
-   ],
-   "start": "18:00",
-   "end": "20:00",
-   "location": "Colibri Garden",
-   "dateFrom": "",
-   "dateTo": "",
-   "fit": {
-    "romantic": 1,
-    "family": 1,
-    "celebration": 1,
-    "relax": 1
-   },
-   "active": true,
-   "source": "manual",
-   "dates": [
-    "2026-12-29"
-   ],
-   "blackouts": [],
-   "migr": 2
-  },
-  {
    "id": "ehhuwamr",
    "name": "Holiday Hacienda",
    "category": "Experience",
@@ -1440,7 +887,8 @@
    "dates": [
     "2026-12-30"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   }
  ]
 }
