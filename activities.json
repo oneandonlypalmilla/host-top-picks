@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-12-30T19:05:42.543Z",
+ "publishedAt": "2026-12-30T20:30:25.383Z",
  "activities": [
   {
    "id": "nd05z2oq",
@@ -916,6 +916,34 @@
    ],
    "blackouts": [],
    "migr": 2
+  },
+  {
+   "id": "jasw8c9d",
+   "name": "Corazón Playero",
+   "category": "Experience",
+   "description": "Labeled as \"Wearable Art\", Isabel Andrade's Corazón Playero has become synonymous with high quality, hand crafted hats and accessories. Handwoven and produced in Los Cabos, each hat is a unique storytelling piece that can be customized for the perfect gift or keepsake.\n\nJoin us for an exclusive pop up with the local hatmakers to learn the art of the trade, peruse the latest collection or create your own unique design.",
+   "days": [
+    2,
+    5
+   ],
+   "start": "09:00",
+   "end": "14:00",
+   "location": "Hacienda Fountain",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-30",
+    "2027-01-02"
+   ],
+   "blackouts": []
   }
  ]
 }
