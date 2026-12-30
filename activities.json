@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-12-30T17:32:13.202Z",
+ "publishedAt": "2026-12-30T18:31:21.453Z",
  "activities": [
   {
    "id": "nd05z2oq",
@@ -889,6 +889,32 @@
    ],
    "blackouts": [],
    "migr": 2
+  },
+  {
+   "id": "5c4ibths",
+   "name": "Candlelight Concert",
+   "category": "Experience",
+   "description": "Two thousand lights. Four musicians. One hour of live music by candlelight.\nJoin us at 8:00 pm for our Candlelight Concert, an intimate quartet performance at The Chapel.\n\nNo reservations required. Simply follow the light.",
+   "days": [
+    2
+   ],
+   "start": "20:00",
+   "end": "21:00",
+   "location": "One&Only Chapel",
+   "dateFrom": "",
+   "dateTo": "",
+   "fit": {
+    "romantic": 1,
+    "family": 1,
+    "celebration": 1,
+    "relax": 1
+   },
+   "active": true,
+   "source": "manual",
+   "dates": [
+    "2026-12-30"
+   ],
+   "blackouts": []
   }
  ]
 }
