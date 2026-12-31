@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-12-30T20:30:25.383Z",
+ "publishedAt": "2026-12-31T19:05:43.423Z",
  "activities": [
   {
    "id": "nd05z2oq",
@@ -505,7 +505,12 @@
    "active": true,
    "source": "manual",
    "dates": [],
-   "blackouts": [],
+   "blackouts": [
+    {
+     "from": "2026-12-31",
+     "to": "2026-12-31"
+    }
+   ],
    "migr": 2
   },
   {
@@ -943,7 +948,8 @@
     "2026-12-30",
     "2027-01-02"
    ],
-   "blackouts": []
+   "blackouts": [],
+   "migr": 2
   }
  ]
 }
