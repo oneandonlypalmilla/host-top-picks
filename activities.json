@@ -2,7 +2,7 @@
  "app": "host-top-picks",
  "kind": "activities",
  "version": 4,
- "publishedAt": "2026-12-31T19:05:43.423Z",
+ "publishedAt": "2027-01-02T05:44:51.409Z",
  "activities": [
   {
    "id": "nd05z2oq",
@@ -611,6 +611,10 @@
     {
      "from": "2026-12-31",
      "to": "2026-12-31"
+    },
+    {
+     "from": "2027-01-02",
+     "to": "2027-01-03"
     }
    ],
    "migr": 2
